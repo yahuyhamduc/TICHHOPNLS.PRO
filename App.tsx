@@ -144,14 +144,14 @@ const App: React.FC = () => {
           animate={{ opacity: 1, scale: 1 }}
           className="w-full max-w-md bg-white/80 backdrop-blur-xl rounded-[2.5rem] p-10 shadow-2xl shadow-blue-200/50 border border-white/50 relative z-10"
         >
-          <div className="text-center mb-10">
+          <div className="text-center mb-10 text-[#ef17bc]">
             <motion.div 
               whileHover={{ scale: 1.1, rotate: 5 }}
               className="w-20 h-20 bg-gradient-to-br from-blue-500 to-indigo-700 rounded-3xl flex items-center justify-center shadow-xl shadow-blue-200 mx-auto mb-6"
             >
               <GraduationCap className="text-white w-10 h-10" />
             </motion.div>
-            <h1 className="text-3xl font-black text-[#eb1313] tracking-tight mb-2 uppercase">SOẠN KẾ HOẠCH BÀI DẠY TÍCH HỢP NĂNG LỰC SỐ PRO</h1>
+            <h1 className="text-3xl font-black text-[#d813eb] tracking-tight mb-2 uppercase text-center">SOẠN KẾ HOẠCH BÀI DẠY TÍCH HỢP NĂNG LỰC SỐ PRO</h1>
             <p className="text-blue-600 font-bold text-lg mb-4">Thầy Gia Huy chào mừng bạn đến với AI soạn giảng thông minh</p>
             <p className="text-slate-500 font-medium">Nhập mã kích hoạt để truy cập hệ thống</p>
           </div>
